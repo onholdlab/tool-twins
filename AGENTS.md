@@ -1,5 +1,10 @@
 # 開發規則（Claude Code 與 Codex 共用）
 
+## 線上版在官網
+
+- 線上版只有 https://onholdlab.com/tool-twins/，檔案在 onholdlab/onholdlab.github.io 的 `tool-twins/`。改完這裡，把同一份 `index.html` 也放過去。
+- 從 github.io 打開會自動轉到官網（規格：`tests/own-domain.test.mjs`）。
+
 ## 規格先行（SDD）
 
 規格＝本檔的規則、README，加上測試（`tests`）。改行為一律照這個順序：
